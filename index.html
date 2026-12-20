@@ -500,6 +500,15 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
 .wa-float:hover{background:var(--deep);transform:scale(1.06)}
 .wa-float svg{width:30px;height:30px}
 
+[hidden]{display:none !important}
+.feat-badge{
+  position:absolute;z-index:3;top:14px;right:14px;background:#fff;color:var(--deep);
+  font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  padding:5px 11px;border-radius:999px;box-shadow:0 6px 16px rgba(4,27,64,.35);
+}
+.gfx-art .feat-badge{top:12px;right:12px}
+.thumb .feat-badge{top:52px}
+
 /* reveal */
 .reveal{transform:translateY(14px);transition:transform .6s ease}
 .reveal.in{transform:none}
@@ -583,18 +592,18 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
   </div>
   <div class="bar-cats">
     <div class="wrap cats-inner">
-      <a class="cats-label" href="#work">Selected Work</a>
+      <a class="cats-label" href="#work">My Work</a>
       <button class="cat-arrow" id="catPrev" aria-label="Scroll categories left">‹</button>
       <nav class="cats-scroll" id="catScroll" aria-label="Work categories">
         <a href="#cat-cinematography">Cinematography</a>
         <a href="#cat-editing">Video Editing</a>
         <a href="#cat-motion">Motion Graphics</a>
-        <a href="#graphic-design">Graphic Design</a>
+        <a href="#cat-graphic">Graphic Design</a>
         <a href="#cat-documentary">Documentary</a>
         <a href="#cat-shortfilm">Short Film</a>
         <a href="#cat-talking">Talking Head</a>
-        <a href="#skills">Sound Design</a>
-        <a href="#experience">Group Work</a>
+        <a href="#cat-sound">Sound Design</a>
+        <a href="#cat-group">Group Work</a>
       </nav>
       <button class="cat-arrow" id="catNext" aria-label="Scroll categories right">›</button>
     </div>
@@ -618,10 +627,10 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="badge"><span class="dot"></span>Open for freelance projects &amp; collaborations</span>
-        <h1>MD. RAHAT<span class="accent">Shoot. Edit. Animate.</span></h1>
-        <p class="role">Video Editor <span>|</span> Cinematographer <span>|</span> Motion Designer</p>
-        <p class="lede">Video editor and cinematographer who shoots, edits and animates. At <b>The Art of Creation</b>, I trained in cinematography, video editing, motion graphics and script writing, and made promotional videos and Bengali voiceover videos with animated captions. Before that, I spent five years at <b>Dhaka Times</b> handling news photos, social media and publishing.</p>
+        <span class="badge"><span class="dot"></span><span id="heroBadge">Open for freelance projects &amp; collaborations</span></span>
+        <h1><span id="heroName">MD. RAHAT</span><span class="accent" id="heroTagline">Shoot. Edit. Animate.</span></h1>
+        <p class="role" id="heroRole">Video Editor <span>|</span> Cinematographer <span>|</span> Motion Designer</p>
+        <p class="lede" id="heroLede">Video editor and cinematographer who shoots, edits and animates. At <b>The Art of Creation</b>, I trained in cinematography, video editing, motion graphics and script writing, and made promotional videos and Bengali voiceover videos with animated captions. Before that, I spent five years at <b>Dhaka Times</b> handling news photos, social media and publishing.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#work">View My Work
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -660,7 +669,7 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
     <div class="sec-head reveal">
       <span class="kicker">What I Do</span>
       <h2>From Idea to Final Frame:<br><span class="accent">Everything Under One Roof</span></h2>
-      <p>One creator. One vision. Your story, from the first idea to the final frame — <span class="bn">শুটিং, এডিটিং, মোশন আর ডিজাইন, সব এক জায়গায়।</span></p>
+      <p id="aboutText">One creator. One vision. Your story, from the first idea to the final frame — <span class="bn">শুটিং, এডিটিং, মোশন আর ডিজাইন, সব এক জায়গায়।</span></p>
     </div>
 
     <div class="roles">
@@ -736,7 +745,7 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
           </ul>
           <span class="pill">Photoshop</span>
           <span class="spacer"></span>
-          <a class="link-btn" href="#graphic-design">View Work →</a>
+          <a class="link-btn" href="#cat-graphic">View Work →</a>
         </div>
       </article>
     </div>
@@ -798,190 +807,67 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
     </div>
   </div>
 </section>
-<!-- ================= SELECTED WORK ================= -->
+<!-- ================= MY WORK ================= -->
 <section class="tint" id="work">
   <div class="wrap">
     <div class="sec-head left reveal">
       <span class="kicker">Portfolio</span>
-      <h2>Selected <span class="accent">Work</span></h2>
-      <p>Tap any project to watch it in my portfolio folder on Google Drive — 29+ works across 10 categories.</p>
+      <h2>My <span class="accent">Work</span></h2>
+      <p>Every category holds only its own works — tap any project to watch it on Google Drive.</p>
     </div>
 
-    <!-- Cinematography -->
-    <div class="work-group" id="cat-cinematography">
+    <div class="work-group" id="cat-cinematography" data-category="Cinematography">
       <h3>Cinematography <span class="count">Camera &amp; Lighting</span></h3>
-      <div class="work-grid">
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Cinematography</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Cinematic Low Angle</span><span class="t-bn bn">সিনেমাটিক লো অ্যাঙ্গেল শট</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Cinematic Low Angle</h4>
-            <p>Low-angle camera practice — framing, movement and light.</p>
-            <p class="work-role"><b>My role:</b> Cinematography</p>
-          </div>
-        </a>
-      </div>
+      <div class="work-grid" data-work-grid></div>
     </div>
 
-    <!-- Video Editing -->
-    <div class="work-group" id="cat-editing">
+    <div class="work-group" id="cat-editing" data-category="Video Editing">
       <h3>Video Editing <span class="count">Edit &amp; Color</span></h3>
-      <div class="work-grid">
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb v2">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Video Editing</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Rural Life Story</span><span class="t-bn bn">গ্রামের জীবনের গল্প</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Rural Life Story — Video Edit</h4>
-            <p>A story-driven edit of everyday rural life in Bangladesh.</p>
-            <p class="work-role"><b>My role:</b> Editing · Color Grading</p>
-          </div>
-        </a>
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb v3">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Multicam Edit</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Islamic Lecture</span><span class="t-bn bn">ইসলামিক লেকচার — মাল্টিক্যাম</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Islamic Lecture — Multicam Edit</h4>
-            <p>Multi-camera lecture edit with clean cuts and clear audio.</p>
-            <p class="work-role"><b>My role:</b> Multicam Editing · Sound</p>
-          </div>
-        </a>
-      </div>
+      <div class="work-grid" data-work-grid></div>
     </div>
 
-    <!-- Motion Graphics -->
-    <div class="work-group" id="cat-motion">
+    <div class="work-group" id="cat-motion" data-category="Motion Graphics">
       <h3>Motion Graphics <span class="count">Promo &amp; Animation</span></h3>
-      <div class="work-grid">
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb v4">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Motion Promo</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">bKash Promo</span><span class="t-bn bn">মোবাইল ব্যাংকিং প্রোমো</span></span>
-          </div>
-          <div class="work-body">
-            <h4>bKash Promo</h4>
-            <p>Motion graphics promo concept for mobile banking.</p>
-            <p class="work-role"><b>My role:</b> Motion Graphics · Editing</p>
-          </div>
-        </a>
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Motion Promo</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Othoba Furniture Promo</span><span class="t-bn bn">ফার্নিচার প্রোমো ভিডিও</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Othoba Furniture Promo</h4>
-            <p>Product promo animation for furniture e-commerce.</p>
-            <p class="work-role"><b>My role:</b> Motion Graphics · Editing</p>
-          </div>
-        </a>
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb v2">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Commercial</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Pond's Skincare Commercial</span><span class="t-bn bn">স্কিনকেয়ার কমার্শিয়াল</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Pond's Skincare Commercial</h4>
-            <p>Beauty product commercial edit with motion elements.</p>
-            <p class="work-role"><b>My role:</b> Editing · Motion Graphics</p>
-          </div>
-        </a>
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb v3">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Brand Intro</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Personal Brand Intro</span><span class="t-bn bn">পার্সোনাল ব্র্যান্ড ইন্ট্রো</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Personal Brand Intro</h4>
-            <p>Animated intro for my own personal brand.</p>
-            <p class="work-role"><b>My role:</b> Motion Design · Sound</p>
-          </div>
-        </a>
-      </div>
+      <div class="work-grid" data-work-grid></div>
     </div>
 
-    <!-- Documentary -->
-    <div class="work-group" id="cat-documentary">
+    <div class="work-group" id="cat-graphic" data-category="Graphic Design">
+      <h3>Graphic Design <span class="count">Poster &amp; Design</span></h3>
+      <div class="gfx-grid" data-work-grid></div>
+    </div>
+
+    <div class="work-group" id="cat-documentary" data-category="Documentary">
       <h3>Documentary <span class="count">Real Stories</span></h3>
-      <div class="work-grid wide">
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb wide">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Documentary</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Village Documentary</span><span class="t-bn bn">গ্রামের ডকুমেন্টারি</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Village Documentary</h4>
-            <p>Documentary storytelling from village life.</p>
-            <p class="work-role"><b>My role:</b> Cinematography · Editing</p>
-          </div>
-        </a>
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb wide v2">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Documentary</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Meradia — Documentary</span><span class="t-bn bn">মেরাদিয়া ডকুমেন্টারি</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Meradia — Documentary</h4>
-            <p>Place-based documentary film from Meradia, Dhaka.</p>
-            <p class="work-role"><b>My role:</b> Cinematography · Editing</p>
-          </div>
-        </a>
-      </div>
+      <div class="work-grid wide" data-work-grid></div>
     </div>
 
-    <!-- Short Film + Talking Head -->
-    <div class="work-group" id="cat-shortfilm">
+    <div class="work-group" id="cat-shortfilm" data-category="Short Film">
       <h3>Short Film <span class="count">Fiction</span></h3>
-      <div class="work-grid wide">
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb wide v4">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Short Film</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Shongo — Short Film</span><span class="t-bn bn">“সঙ্গ” — শর্ট ফিল্ম</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Shongo — Short Film</h4>
-            <p>Short film project — story, shoot and edit.</p>
-            <p class="work-role"><b>My role:</b> Script · Cinematography · Editing</p>
-          </div>
-        </a>
-      </div>
+      <div class="work-grid wide" data-work-grid></div>
     </div>
 
-    <div class="work-group" id="cat-talking">
+    <div class="work-group" id="cat-talking" data-category="Talking Head">
       <h3>Talking Head <span class="count">On-Camera</span></h3>
-      <div class="work-grid wide">
-        <a class="work-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-          <div class="thumb wide v3">
-            <span class="t-cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Talking Head</span>
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-            <span><span class="t-title">Talking Head — Md. Rahat</span><span class="t-bn bn">টকিং হেড ভিডিও</span></span>
-          </div>
-          <div class="work-body">
-            <h4>Talking Head — Md. Rahat</h4>
-            <p>On-camera presentation with Bengali captions.</p>
-            <p class="work-role"><b>My role:</b> Presenter · Editing · Captions</p>
-          </div>
-        </a>
-      </div>
+      <div class="work-grid wide" data-work-grid></div>
+    </div>
+
+    <div class="work-group" id="cat-sound" data-category="Sound Design">
+      <h3>Sound Design <span class="count">Audio &amp; Scene Sound</span></h3>
+      <div class="work-grid wide" data-work-grid></div>
+    </div>
+
+    <div class="work-group" id="cat-group" data-category="Group Work">
+      <h3>Group Work <span class="count">Team Projects</span></h3>
+      <div class="work-grid wide" data-work-grid></div>
+    </div>
+
+    <div class="work-group" id="cat-mywork" data-category="My Work" hidden>
+      <h3>My Work <span class="count">Personal Works</span></h3>
+      <div class="work-grid" data-work-grid></div>
     </div>
 
     <div class="drive-note reveal">
-      <p>Full portfolio — all 29+ works in 10 organized folders — is on Google Drive.</p>
+      <p>Full portfolio — all works in organized category folders — is on Google Drive.</p>
       <a class="btn btn-primary" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg>
         Open Full Portfolio on Drive</a>
@@ -989,42 +875,6 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
   </div>
 </section>
 
-<!-- ================= GRAPHIC DESIGN ================= -->
-<section id="graphic-design">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">Graphic Design</span>
-      <h2>Design <span class="accent">Gallery</span></h2>
-      <p>Posters, cards and retouching — made in Photoshop for print and social media.</p>
-    </div>
-    <div class="gfx-grid">
-      <a class="gfx-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-        <div class="gfx-art a1">
-          <div class="bizcard"><b>MD. RAHAT</b><span>Video Editor · Cinematographer</span><i></i><i class="short"></i></div>
-        </div>
-        <div class="gfx-body"><h4>Business Card Designs</h4><p>Clean, print-ready business card layouts.</p></div>
-      </a>
-      <a class="gfx-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-        <div class="gfx-art a2">
-          <div class="poster-txt"><small>POSTER</small>SAVE<br>THE WORLD</div>
-        </div>
-        <div class="gfx-body"><h4>“Save The World” Poster</h4><p>Awareness poster with bold typography.</p></div>
-      </a>
-      <a class="gfx-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-        <div class="gfx-art a3">
-          <div class="poster-txt"><small>SHORT FILM</small>SEPARATION</div>
-        </div>
-        <div class="gfx-body"><h4>“Separation” Film Poster</h4><p>Poster design for a short film.</p></div>
-      </a>
-      <a class="gfx-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
-        <div class="gfx-art a4">
-          <div class="poster-txt"><small>PHOTOSHOP</small>Photo<br>Retouching</div>
-        </div>
-        <div class="gfx-body"><h4>Photo Retouching</h4><p>Color correction and clean, natural retouch.</p></div>
-      </a>
-    </div>
-  </div>
-</section>
 <!-- ================= SERVICES ================= -->
 <section class="tint" id="services">
   <div class="wrap">
@@ -1034,7 +884,7 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
       <p>For shops, brands, creators and organizations — <span class="bn">আপনার ব্যবসা বা পেজের জন্য ভিডিও লাগলে মেসেজ করুন।</span></p>
     </div>
 
-    <div class="svc-grid">
+    <div class="svc-grid" id="servicesGrid">
       <article class="svc-card reveal">
         <span class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
         <h3>Product &amp; Commercial Video</h3>
@@ -1111,7 +961,7 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
       <p>From five years in a newsroom, warehouse operations and e-commerce customer care to residential training in film and motion design.</p>
     </div>
 
-    <div class="exp-list">
+    <div class="exp-list" id="expList">
       <article class="exp-card reveal">
         <div class="exp-side">
           <span class="org-mark">AS</span>
@@ -1226,7 +1076,7 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
         <div class="panel reveal">
           <h3>Core Skills</h3>
           <p class="sub">What I do every day, from shoot to final export.</p>
-          <div class="chips">
+          <div class="chips" id="coreSkills">
             <span class="chip solid">Video Editing &amp; Color Grading</span>
             <span class="chip solid">Cinematography &amp; Lighting</span>
             <span class="chip solid">Motion Graphics &amp; Sound</span>
@@ -1242,7 +1092,7 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
         <div class="panel reveal">
           <h3>AI Tools &amp; More</h3>
           <p class="sub">AI-assisted workflow for faster, smarter production.</p>
-          <div class="chips">
+          <div class="chips" id="aiSkills">
             <span class="chip solid">ChatGPT</span>
             <span class="chip solid">Claude</span>
             <span class="chip solid">Gemini</span>
@@ -1258,7 +1108,7 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
       <div class="panel reveal">
         <h3>Software</h3>
         <p class="sub">My main editing and design tools.</p>
-        <div class="soft-grid">
+        <div class="soft-grid" id="softwareGrid">
           <div class="soft"><span class="tile">Pr</span><b>Premiere Pro</b><span>Video Editing</span></div>
           <div class="soft"><span class="tile">Ae</span><b>After Effects</b><span>Motion Graphics</span></div>
           <div class="soft"><span class="tile">Ps</span><b>Photoshop</b><span>Graphic Design</span></div>
@@ -1356,23 +1206,23 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
       <div class="contact-cards">
         <a class="c-card reveal" href="https://wa.me/8801940376805" target="_blank" rel="noopener">
           <span class="c-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.47 1.33 4.98L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.47 0 9.93-4.45 9.93-9.93C21.98 6.45 17.52 2 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 4.54 0 8.23 3.7 8.23 8.24 0 4.54-3.7 8.23-8.23 8.23Z"/></svg></span>
-          <span><small>Phone / WhatsApp</small><b>01940-376805</b></span>
+          <span><small>Phone / WhatsApp</small><b id="contactWhatsapp">01940-376805</b></span>
         </a>
         <a class="c-card reveal" href="tel:+8801518422646">
           <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span>
-          <span><small>Phone (Alt)</small><b>01518-422646</b></span>
+          <span><small>Phone (Alt)</small><b id="contactPhoneAlt">01518-422646</b></span>
         </a>
         <a class="c-card reveal" href="mailto:rahat.asia1996@gmail.com">
           <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
-          <span><small>Email</small><b>rahat.asia1996@gmail.com</b></span>
+          <span><small>Email</small><b id="contactEmail">rahat.asia1996@gmail.com</b></span>
         </a>
         <div class="c-card reveal">
           <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
-          <span><small>Location</small><b>404/A Free School Street, Hatirpool, Dhaka-1205, Bangladesh</b></span>
+          <span><small>Location</small><b id="contactLocation">404/A Free School Street, Hatirpool, Dhaka-1205, Bangladesh</b></span>
         </div>
         <a class="c-card reveal" href="https://www.facebook.com/rahatworlds" target="_blank" rel="noopener">
           <span class="c-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></span>
-          <span><small>Facebook Page</small><b>Rahat World — facebook.com/rahatworlds</b></span>
+          <span><small>Facebook Page</small><b id="contactFacebook">Rahat World — facebook.com/rahatworlds</b></span>
         </a>
         <a class="c-card reveal" href="https://drive.google.com/drive/folders/1Je9UbX82o53Xz9OxUVlFWFFdP_lcZs1j" target="_blank" rel="noopener">
           <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
@@ -1443,8 +1293,8 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
       <div>
         <h4>Explore</h4>
         <ul class="foot-links">
-          <li><a href="#work">Selected Work</a></li>
-          <li><a href="#graphic-design">Graphic Design</a></li>
+          <li><a href="#work">My Work</a></li>
+          <li><a href="#cat-graphic">Graphic Design</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -1460,6 +1310,8 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
           <li><a href="#cat-documentary">Documentary</a></li>
           <li><a href="#cat-shortfilm">Short Film</a></li>
           <li><a href="#cat-talking">Talking Head</a></li>
+          <li><a href="#cat-sound">Sound Design</a></li>
+          <li><a href="#cat-group">Group Work</a></li>
         </ul>
       </div>
       <div>
@@ -1475,7 +1327,7 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© <span id="year">2026</span> Md. Rahat. All rights reserved.</span>
+      <span>© <span id="year">2026</span> Md. Rahat. All rights reserved. · <a href="admin.html">Admin Login</a></span>
       <span class="bn">ঢাকা, বাংলাদেশ থেকে তৈরি</span>
     </div>
   </div>
@@ -1489,6 +1341,169 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
 (function(){
   "use strict";
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Built-in fallback data. On the live site, works.json (published from
+     admin.html) replaces this, so new works appear automatically. */
+  var SITE_DATA = {"content": {"about": "One creator. One vision. Your story, from the first idea to the final frame — শুটিং, এডিটিং, মোশন আর ডিজাইন, সব এক জায়গায়।", "contact": {"email": "rahat.asia1996@gmail.com", "facebook": "https://www.facebook.com/rahatworlds", "location": "404/A Free School Street, Hatirpool, Dhaka-1205, Bangladesh", "phoneAlt": "01518-422646", "whatsapp": "01940376805"}, "experience": [{"mark": "AS", "org": "Asuna Skill Development Institute", "period": "14 Sep – 20 Dec 2026 · 3 Months", "points": ["Professional training in cinematography, video editing, motion graphics, graphic design, script writing and content creation.", "Practised camera work, lighting, editing workflow and motion design through hands-on projects.", "Produced promotional and social-media video content, including Bengali voiceover videos with animated keyword captions."], "position": "Student / Trainee — The Art of Creation (Residential)", "tags": ["Cinematography", "Video Editing", "Motion Graphics", "Script Writing", "Graphic Design", "Content Creation"]}, {"mark": "DT", "org": "Dhaka Times", "period": "2016 – 2021 · 5 Years", "points": ["Managed SEO to improve website visibility and traffic.", "Handled social media platforms for content sharing and audience engagement.", "Edited photos and updated and published news articles regularly."], "position": "IT Assistant", "tags": ["SEO", "Social Media", "Photo Editing", "News Publishing"]}, {"mark": "EDGE", "org": "EDGE Project — BCC, ICT Division", "period": "Trainer", "points": ["Delivered hands-on training on essential digital productivity tools in classroom settings.", "Supported learners with instruction, communication and guidance."], "position": "Trainer (MS Office / Digital Skills)", "tags": ["MS Office", "Digital Skills", "Training", "Communication"]}, {"mark": "TSA", "org": "TSA Buying House", "period": "Warehouse In-charge", "points": ["Worked as Warehouse In-charge at TSA, a buying house, with responsibility for warehouse operations.", "Looked after inventory and day-to-day warehouse activities."], "position": "Warehouse In-charge", "tags": ["Warehouse Operations", "Inventory", "Responsibility"]}, {"mark": "CM", "org": "Care Me", "period": "Customer Care", "points": ["Worked in Customer Care at Care Me, an online shopping e-commerce platform.", "Provided customer support to online shoppers."], "position": "Customer Care — Online Shopping E-commerce", "tags": ["Customer Care", "E-commerce", "Customer Support"]}], "hero": {"badge": "Open for freelance projects & collaborations", "lede": "Video editor and cinematographer who shoots, edits and animates. At **The Art of Creation**, I trained in cinematography, video editing, motion graphics and script writing, and made promotional videos and Bengali voiceover videos with animated captions. Before that, I spent five years at **Dhaka Times** handling news photos, social media and publishing.", "name": "MD. RAHAT", "role": "Video Editor | Cinematographer | Motion Designer", "tagline": "Shoot. Edit. Animate."}, "services": [{"description": "30-second product ads with Bengali voiceover and animated captions — made from your product photos or a full shoot.", "title": "Product & Commercial Video"}, {"description": "Scroll-stopping reels for Facebook and YouTube — strong hook in the first seconds, captions, music and clean cuts.", "title": "Social Media Reels"}, {"description": "Real people, real stories. Script, shoot and edit for documentary and human-story videos.", "title": "Documentary & Storytelling"}, {"description": "Send your footage — get back a polished edit with color grading, sound design and subtitles.", "title": "Video Editing & Color Grading"}, {"description": "Animated titles, keyword captions, logo animation and promo motion design in After Effects.", "title": "Motion Graphics"}, {"description": "Camera and lighting for interviews, talking-head videos, events and commercial shoots.", "title": "Cinematography"}], "skills": {"ai": ["ChatGPT", "Claude", "Gemini", "ElevenLabs", "AI Filmmaking", "Social Media & Facebook Marketing", "Microsoft Office 365", "Java · Spring Boot · Flutter"], "core": ["Video Editing & Color Grading", "Cinematography & Lighting", "Motion Graphics & Sound", "Script Writing & Storytelling", "Graphic Design", "Content Creation", "Concept Development & Visualisation", "Creative Problem-Solving & Teamwork", "Training & Clear Communication", "Ability to Work Under Pressure"], "software": [{"abbr": "Pr", "name": "Premiere Pro", "sub": "Video Editing"}, {"abbr": "Ae", "name": "After Effects", "sub": "Motion Graphics"}, {"abbr": "Ps", "name": "Photoshop", "sub": "Graphic Design"}]}}, "items": [{"bn": "মেরাদিয়ায় সিনেমাটোগ্রাফি", "category": "Cinematography", "description": "Camera work shot in Meradia, Dhaka — framing, movement and natural light.", "featured": true, "id": "meradia-cinematography", "link": "https://drive.google.com/file/d/1CNOiTcKagi1F-HuACkAKE7JQmScMGIdn/view?usp=drivesdk", "role": "Cinematography", "title": "Meradia — Cinematography"}, {"bn": "কম্পিউটার ল্যাবে স্ট্যাটিক শট", "category": "Cinematography", "description": "Static camera shot practice inside a computer lab.", "featured": false, "id": "static-shot-computer-lab", "link": "https://drive.google.com/file/d/15C27vz_XCoydowB7ZRx4mSOKZq9i1f8i/view?usp=drivesdk", "role": "Cinematography", "title": "Static Shot — Computer Lab"}, {"bn": "নদীর পাড়ে পোর্ট্রেট শট", "category": "Cinematography", "description": "Cinematography practice — portrait framing by the river.", "featured": false, "id": "riverside-portrait", "link": "https://drive.google.com/file/d/1egmHFkF_HaAr6dVc6ScXuBJVxLuMUX1V/view?usp=drivesdk", "role": "Cinematography", "title": "Riverside Portrait"}, {"bn": "সিনেমাটিক লো অ্যাঙ্গেল এডিট", "category": "Video Editing", "description": "Low-angle footage shaped into a cinematic edit.", "featured": true, "id": "cinematic-low-angle-edit", "link": "https://drive.google.com/file/d/1HcQqkT2ah4K7tqqBVqEO5UOl7YEXgQvX/view?usp=drivesdk", "role": "Editing · Color Grading", "title": "Cinematic Low Angle — Video Edit"}, {"bn": "গ্রামের জীবনের গল্প", "category": "Video Editing", "description": "A story-driven edit of everyday rural life in Bangladesh.", "featured": false, "id": "rural-life-story", "link": "https://drive.google.com/file/d/1h6pk3GmCzPJIIROvPdNJhkaTf6C1dks_/view?usp=drivesdk", "role": "Editing · Color Grading", "title": "Rural Life Story — Video Edit"}, {"bn": "ইসলামিক লেকচার — মাল্টিক্যাম", "category": "Video Editing", "description": "Multi-camera lecture edit with clean cuts and clear audio.", "featured": false, "id": "islamic-lecture-multicam", "link": "https://drive.google.com/file/d/1Gah0if1o0mFuLtwToOrQWmVuWbqm9cih/view?usp=drivesdk", "role": "Multicam Editing · Sound", "title": "Islamic Lecture — Multicam Edit"}, {"bn": "মোবাইল ব্যাংকিং প্রোমো", "category": "Motion Graphics", "description": "Motion graphics promo concept for mobile banking.", "featured": true, "id": "bkash-promo", "link": "https://drive.google.com/file/d/1wZan8bb_lssBwnkzyKmB2Pk9mwofKo6h/view?usp=drivesdk", "role": "Motion Graphics · Editing", "title": "bKash Promo"}, {"bn": "ফার্নিচার প্রোমো ভিডিও", "category": "Motion Graphics", "description": "Product promo animation for furniture e-commerce.", "featured": false, "id": "othoba-furniture-promo", "link": "https://drive.google.com/file/d/13A9hFDNlv1z-XJvV8ao3Jerdl9tcoXd-/view?usp=drivesdk", "role": "Motion Graphics · Editing", "title": "Othoba Furniture Promo"}, {"bn": "স্কিনকেয়ার কমার্শিয়াল", "category": "Motion Graphics", "description": "Beauty product commercial with motion elements, made for Rahat World.", "featured": false, "id": "ponds-commercial", "link": "https://drive.google.com/file/d/1Trfh5eQilK77mv2tY9tMu2nUFL0QEMwH/view?usp=drivesdk", "role": "Editing · Motion Graphics", "title": "Pond's Skincare Commercial"}, {"bn": "পার্সোনাল ব্র্যান্ড ইন্ট্রো", "category": "Motion Graphics", "description": "Animated intro for my own personal brand.", "featured": false, "id": "personal-brand-intro", "link": "https://drive.google.com/file/d/1SwKbg5t3bqod-yrBV8efnGoYXQvMU9XL/view?usp=drivesdk", "role": "Motion Design · Sound", "title": "Personal Brand Intro"}, {"bn": "শীতের পোশাকের প্যাকেজ প্রোমো", "category": "Motion Graphics", "description": "Promo animation for a winter clothing package.", "featured": false, "id": "winter-clothing-promo", "link": "https://drive.google.com/file/d/1NexyvEnCPuSvgtkHkUFk6Wv-AvQUy5Fl/view?usp=drivesdk", "role": "Motion Graphics · Editing", "title": "Winter Clothing Package Promo"}, {"bn": "গ্রিন ওয়েভ ব্যাকগ্রাউন্ড অ্যানিমেশন", "category": "Motion Graphics", "description": "Animated wave background loop.", "featured": false, "id": "green-wave-animation", "link": "https://drive.google.com/file/d/1yEE6Qs4p1oXgjkgRWPEQBH31J4oiSAIa/view?usp=drivesdk", "role": "Motion Graphics", "title": "Green Wave Background Animation"}, {"bn": "মোশন গ্রাফিক্স স্যাম্পল ১", "category": "Motion Graphics", "description": "Vertical motion graphics sample.", "featured": false, "id": "motion-sample-1", "link": "https://drive.google.com/file/d/1dO2MylRonAcK-yr1lxgoqggwmt-swjop/view?usp=drivesdk", "role": "Motion Graphics", "title": "Motion Graphics Sample 1 — Vertical"}, {"bn": "মোশন গ্রাফিক্স স্যাম্পল ২", "category": "Motion Graphics", "description": "Motion graphics sample work.", "featured": false, "id": "motion-sample-2", "link": "https://drive.google.com/file/d/1jqFu8902BWchqCPekqZMDctWhjPLK2PI/view?usp=drivesdk", "role": "Motion Graphics", "title": "Motion Graphics Sample 2"}, {"bn": "মোশন গ্রাফিক্স স্যাম্পল ৩", "category": "Motion Graphics", "description": "Motion graphics sample work.", "featured": false, "id": "motion-sample-3", "link": "https://drive.google.com/file/d/1huqPgiDDZu_QB48FJ3ZF825gleIo-ll5/view?usp=drivesdk", "role": "Motion Graphics", "title": "Motion Graphics Sample 3"}, {"bn": "বিজনেস কার্ড ডিজাইন", "category": "Graphic Design", "description": "Print-ready business card design with logo.", "featured": true, "id": "business-card-logo", "link": "https://drive.google.com/file/d/1Ixv2sg7eLm67LVifLeHioXMMZKAbr3Lu/view?usp=drivesdk", "role": "Graphic Design", "title": "Business Card — Rahat World (Logo)"}, {"bn": "বিজনেস কার্ড — বেগুনি", "category": "Graphic Design", "description": "Business card design, purple version.", "featured": false, "id": "business-card-purple", "link": "https://drive.google.com/file/d/1HsSw2mjIc3bWKU-aL5OD3ErQR1PUSBjz/view?usp=drivesdk", "role": "Graphic Design", "title": "Business Card — Rahat World (Purple)"}, {"bn": "বিজনেস কার্ড — সবুজ", "category": "Graphic Design", "description": "Business card design, green version.", "featured": false, "id": "business-card-green", "link": "https://drive.google.com/file/d/1Fx2BEWuTaaIVIC87wovZzHnDrYoDLdXb/view?usp=drivesdk", "role": "Graphic Design", "title": "Business Card — Rahat World (Green)"}, {"bn": "“সেভ দ্য ওয়ার্ল্ড” পোস্টার", "category": "Graphic Design", "description": "Awareness poster with bold typography.", "featured": false, "id": "save-the-world-poster", "link": "https://drive.google.com/file/d/1KhW64mGDXisJcmCgvWeo7IxbdidjssEC/view?usp=drivesdk", "role": "Poster Design", "title": "“Save The World” Poster"}, {"bn": "“সেপারেশন” ফিল্ম পোস্টার", "category": "Graphic Design", "description": "Poster design for a short film.", "featured": false, "id": "separation-poster", "link": "https://drive.google.com/file/d/10eZmM6ihOkTUm2cSpCpLQt2wTHz9lEW_/view?usp=drivesdk", "role": "Poster Design", "title": "“Separation” Film Poster"}, {"bn": "“সেপারেশন” পোস্টার — ভার্টিক্যাল", "category": "Graphic Design", "description": "Vertical version of the Separation film poster.", "featured": false, "id": "separation-poster-vertical", "link": "https://drive.google.com/file/d/19ZQ9yBQJLxnOPmkUZbV5Xz0D5z14fzbj/view?usp=drivesdk", "role": "Poster Design", "title": "“Separation” Poster — Vertical"}, {"bn": "ফটো রিটাচিং", "category": "Graphic Design", "description": "Color correction and clean, natural retouch.", "featured": false, "id": "photo-retouching", "link": "https://drive.google.com/file/d/1XoeG1uCWIJXv2aB2A2Xhc1WnwMC1kTsd/view?usp=drivesdk", "role": "Photo Retouching", "title": "Photo Retouching — Before / After"}, {"bn": "পার্সোনাল প্রোফাইল পোস্টার", "category": "Graphic Design", "description": "Personal profile poster design.", "featured": false, "id": "profile-poster", "link": "https://drive.google.com/file/d/1p6gQVetxWk16p-nTB_roBTG9nUW16tZV/view?usp=drivesdk", "role": "Graphic Design", "title": "Personal Profile Poster — Md Rahat"}, {"bn": "সাব্বির ডকুমেন্টারি", "category": "Documentary", "description": "Documentary story of Sabbir.", "featured": true, "id": "sabbir-documentary", "link": "https://drive.google.com/file/d/1ghYmShdyITRim9ZGgCElXL9VYWopkqVM/view?usp=drivesdk", "role": "Cinematography · Editing", "title": "Sabbir — Documentary"}, {"bn": "মেরাদিয়া ডকুমেন্টারি", "category": "Documentary", "description": "Place-based documentary film from Meradia, Dhaka.", "featured": false, "id": "meradia-documentary", "link": "https://drive.google.com/file/d/1DALMUnsISJOo-OWKQ8H4gybf-IzWzYjX/view?usp=drivesdk", "role": "Cinematography · Editing", "title": "Meradia — Documentary"}, {"bn": "শিমুল ডকুমেন্টারি", "category": "Documentary", "description": "Documentary story of Shimul Hasan.", "featured": false, "id": "shimul-documentary", "link": "https://drive.google.com/file/d/1hC1lGkpycTOZrXzxCJStPcQU9_DHONhM/view?usp=drivesdk", "role": "Cinematography · Editing", "title": "Shimul — Documentary"}, {"bn": "“সঙ্গ” — শর্ট ফিল্ম", "category": "Short Film", "description": "Short film project — story, shoot and edit.", "featured": true, "id": "shongo-short-film", "link": "https://drive.google.com/file/d/1W7Jdoj1wCXX1VHVbbxJqzWA8gL3nry0a/view?usp=drivesdk", "role": "Script · Cinematography · Editing", "title": "Shongo — Short Film"}, {"bn": "টকিং হেড ভিডিও", "category": "Talking Head", "description": "On-camera presentation with Bengali captions.", "featured": true, "id": "talking-head-rahat", "link": "https://drive.google.com/file/d/1ksa8jybe3nIs5x_5reRJWEqtHVccAcZD/view?usp=drivesdk", "role": "Presenter · Editing · Captions", "title": "Talking Head — Md. Rahat"}, {"bn": "টকিং হেড — ইসলামিক বক্তা", "category": "Talking Head", "description": "Talking-head video of an Islamic speaker.", "featured": false, "id": "talking-head-islamic-speaker", "link": "https://drive.google.com/file/d/1aKf8p-EAmOM81DydOs5R7FNL5_z9j5vd/view?usp=drivesdk", "role": "Cinematography · Editing", "title": "Talking Head — Islamic Speaker"}, {"bn": "মেরাদিয়া — সাউন্ড ডিজাইন সিন", "category": "Sound Design", "description": "Sound design for a scene shot in Meradia.", "featured": true, "id": "meradia-sound-design", "link": "https://drive.google.com/file/d/1UeTlvBkg6k4yNkkgo103WfenCjIxEsVl/view?usp=drivesdk", "role": "Sound Design", "title": "Meradia — Sound Design Scene"}, {"bn": "গ্রুপ ওয়ার্ক — অপচয়", "category": "Group Work", "description": "Group project video made with the team.", "featured": false, "id": "group-work-opochoi", "link": "https://drive.google.com/file/d/1T_2psMKjG1oCvOp-FXf3YkwUc4ygBXX_/view?usp=drivesdk", "role": "Group Work", "title": "Group Work — Opochoi"}, {"bn": "গ্রুপ ওয়ার্ক — বিজ্ঞাপন", "category": "Group Work", "description": "Group project ad video made with the team.", "featured": false, "id": "group-work-add", "link": "https://drive.google.com/file/d/14qv9c0Jrc89fAjRQ8kiv6hIq_kfkubVw/view?usp=drivesdk", "role": "Group Work", "title": "Group Work — Ad"}]};
+  var whatsappIntl = "8801940376805";
+
+  function esc(s){
+    return String(s == null ? "" : s)
+      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  }
+  function bold(s){ return esc(s).replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>"); }
+  function $(id){ return document.getElementById(id); }
+
+  var playSvg = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+  var catSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>';
+  var checkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+
+  function workCard(item, i, wide){
+    var variant = ["", " v2", " v3", " v4"][i % 4];
+    return '<a class="work-card reveal" href="' + esc(item.link || "#work") + '" target="_blank" rel="noopener">' +
+      '<div class="thumb' + variant + (wide ? " wide" : "") + '">' +
+        (item.featured ? '<span class="feat-badge">Featured</span>' : '') +
+        '<span class="t-cat">' + catSvg + esc(item.category) + '</span>' +
+        '<span class="play">' + playSvg + '</span>' +
+        '<span><span class="t-title">' + esc(item.title) + '</span>' +
+        (item.bn ? '<span class="t-bn bn">' + esc(item.bn) + '</span>' : '') + '</span>' +
+      '</div>' +
+      '<div class="work-body"><h4>' + esc(item.title) + '</h4>' +
+        '<p>' + esc(item.description) + '</p>' +
+        (item.role ? '<p class="work-role"><b>My role:</b> ' + esc(item.role) + '</p>' : '') +
+      '</div></a>';
+  }
+  function gfxCard(item, i){
+    var art = ["a1","a2","a3","a4"][i % 4];
+    return '<a class="gfx-card reveal" href="' + esc(item.link || "#work") + '" target="_blank" rel="noopener">' +
+      '<div class="gfx-art ' + art + '">' +
+        (item.featured ? '<span class="feat-badge">Featured</span>' : '') +
+        '<div class="poster-txt"><small>GRAPHIC DESIGN</small>' + esc(item.title) + '</div>' +
+      '</div>' +
+      '<div class="gfx-body"><h4>' + esc(item.title) + '</h4><p>' + esc(item.description) + '</p></div></a>';
+  }
+
+  function renderWorks(items){
+    if(!Array.isArray(items)) return;
+    document.querySelectorAll("[data-category]").forEach(function(group){
+      var cat = group.getAttribute("data-category");
+      var mine = items.filter(function(it){ return it && it.category === cat; });
+      mine.sort(function(a,b){ return (b.featured?1:0) - (a.featured?1:0); });
+      var grid = group.querySelector("[data-work-grid]");
+      var wide = grid.classList.contains("wide");
+      grid.innerHTML = mine.map(function(it, i){
+        return cat === "Graphic Design" ? gfxCard(it, i) : workCard(it, i, wide);
+      }).join("");
+      group.hidden = mine.length === 0;
+    });
+  }
+
+  function normalizeWhatsapp(num){
+    var d = String(num || "").replace(/\D/g, "");
+    if(d.indexOf("880") === 0) return d;
+    if(d.indexOf("0") === 0) return "88" + d;
+    return d || "8801940376805";
+  }
+  function displayPhone(num){
+    var d = String(num || "").replace(/\D/g, "");
+    if(d.length === 11) return d.slice(0,5) + "-" + d.slice(5);
+    return String(num || "");
+  }
+  function applyWhatsapp(num){
+    whatsappIntl = normalizeWhatsapp(num);
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(function(a){
+      a.href = a.href.replace(/wa\.me\/\d+/, "wa.me/" + whatsappIntl);
+    });
+    var el = $("contactWhatsapp");
+    if(el) el.textContent = displayPhone(num);
+  }
+
+  var svcIcons = [
+    '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+    '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/>',
+    '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/>',
+    '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/>',
+    '<path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',
+    '<path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/>'
+  ];
+
+  function applyContent(c){
+    if(!c) return;
+    if(c.hero){
+      if(c.hero.badge && $("heroBadge")) $("heroBadge").textContent = c.hero.badge;
+      if(c.hero.name && $("heroName")) $("heroName").textContent = c.hero.name;
+      if(c.hero.tagline && $("heroTagline")) $("heroTagline").textContent = c.hero.tagline;
+      if(c.hero.role && $("heroRole")) $("heroRole").innerHTML = esc(c.hero.role).replace(/\|/g, "<span>|</span>");
+      if(c.hero.lede && $("heroLede")) $("heroLede").innerHTML = bold(c.hero.lede);
+    }
+    if(c.about && $("aboutText")) $("aboutText").innerHTML = bold(c.about);
+    if(c.skills){
+      if(Array.isArray(c.skills.core) && $("coreSkills")){
+        $("coreSkills").innerHTML = c.skills.core.map(function(s, i){
+          return '<span class="chip' + (i < 6 ? " solid" : "") + '">' + esc(s) + '</span>';
+        }).join("");
+      }
+      if(Array.isArray(c.skills.ai) && $("aiSkills")){
+        $("aiSkills").innerHTML = c.skills.ai.map(function(s, i){
+          return '<span class="chip' + (i < 5 ? " solid" : "") + '">' + esc(s) + '</span>';
+        }).join("");
+      }
+      if(Array.isArray(c.skills.software) && $("softwareGrid")){
+        $("softwareGrid").innerHTML = c.skills.software.map(function(s){
+          return '<div class="soft"><span class="tile">' + esc(s.abbr) + '</span><b>' +
+            esc(s.name) + '</b><span>' + esc(s.sub) + '</span></div>';
+        }).join("");
+      }
+    }
+    if(Array.isArray(c.services) && $("servicesGrid")){
+      $("servicesGrid").innerHTML = c.services.map(function(s, i){
+        var msg = encodeURIComponent("Assalamu alaikum Rahat, I want " + (s.title || "a video") + ".");
+        return '<article class="svc-card reveal"><span class="svc-ic">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+          svcIcons[i % svcIcons.length] + '</svg></span>' +
+          '<h3>' + esc(s.title) + '</h3><p>' + esc(s.description) + '</p>' +
+          '<a class="ask" href="https://wa.me/' + whatsappIntl + '?text=' + msg +
+          '" target="_blank" rel="noopener">Ask on WhatsApp →</a></article>';
+      }).join("");
+    }
+    if(Array.isArray(c.experience) && $("expList")){
+      $("expList").innerHTML = c.experience.map(function(e, i){
+        return '<article class="exp-card reveal"><div class="exp-side">' +
+          '<span class="org-mark' + (i % 2 ? " light" : "") + '">' + esc(e.mark || "") + '</span>' +
+          '<h3>' + esc(e.org) + '</h3><p class="pos">' + esc(e.position) + '</p>' +
+          (e.period ? '<span class="when">' + esc(e.period) + '</span>' : '') + '</div>' +
+          '<div class="exp-main"><ul>' +
+          (e.points || []).map(function(p){ return '<li>' + checkSvg + esc(p) + '</li>'; }).join("") +
+          '</ul>' +
+          ((e.tags && e.tags.length) ? '<div class="exp-tags">' + e.tags.map(function(t){
+            return '<span class="chip solid">' + esc(t) + '</span>'; }).join("") + '</div>' : '') +
+          '</div></article>';
+      }).join("");
+    }
+    if(c.contact){
+      if(c.contact.whatsapp) applyWhatsapp(c.contact.whatsapp);
+      if(c.contact.phoneAlt && $("contactPhoneAlt")) $("contactPhoneAlt").textContent = c.contact.phoneAlt;
+      if(c.contact.email && $("contactEmail")) $("contactEmail").textContent = c.contact.email;
+      if(c.contact.location && $("contactLocation")) $("contactLocation").textContent = c.contact.location;
+      if(c.contact.facebook && $("contactFacebook")){
+        $("contactFacebook").textContent = "Rahat World — " +
+          String(c.contact.facebook).replace(/^https?:\/\/(www\.)?/, "");
+      }
+    }
+  }
+
+  function renderAll(data){
+    if(!data) return;
+    if(data.content && data.content.contact && data.content.contact.whatsapp){
+      whatsappIntl = normalizeWhatsapp(data.content.contact.whatsapp);
+    }
+    renderWorks(data.items);
+    applyContent(data.content);
+    document.querySelectorAll(".reveal:not(.in)").forEach(function(el){
+      if(revealObserver){ revealObserver.observe(el); } else { el.classList.add("in"); }
+    });
+  }
 
   /* Header shadow */
   var header = document.querySelector("header.site");
@@ -1504,6 +1519,25 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
   document.getElementById("catNext").addEventListener("click", function(){
     catScroll.scrollBy({left:260, behavior: reduceMotion ? "auto" : "smooth"});
   });
+
+  /* Reveal on scroll */
+  var revealObserver = null;
+  if(!reduceMotion && ("IntersectionObserver" in window)){
+    revealObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); revealObserver.unobserve(e.target); }
+      });
+    }, {threshold:0.08});
+  }
+
+  /* First paint from built-in data, then live data from works.json */
+  renderAll(SITE_DATA);
+  if(window.fetch && location.protocol.indexOf("http") === 0){
+    fetch("works.json", {cache:"no-store"})
+      .then(function(r){ if(!r.ok) throw new Error("works.json " + r.status); return r.json(); })
+      .then(function(data){ if(data && Array.isArray(data.items)) renderAll(data); })
+      .catch(function(){ /* keep built-in items */ });
+  }
 
   /* Active category link while scrolling */
   var catLinks = {};
@@ -1524,19 +1558,6 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
     var el = document.getElementById(id);
     if(el) spy.observe(el);
   });
-
-  /* Reveal on scroll */
-  var revealEls = document.querySelectorAll(".reveal");
-  if(reduceMotion || !("IntersectionObserver" in window)){
-    revealEls.forEach(function(el){ el.classList.add("in"); });
-  } else {
-    var ro = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){ e.target.classList.add("in"); ro.unobserve(e.target); }
-      });
-    }, {threshold:0.08});
-    revealEls.forEach(function(el){ ro.observe(el); });
-  }
 
   /* Animated stat counters */
   var counters = document.querySelectorAll("[data-count]");
@@ -1578,12 +1599,13 @@ footer h4{color:#fff;font-size:1rem;font-weight:800;margin-bottom:16px}
       "I need: " + service
     ];
     if(msg){ lines.push("", "Project details: " + msg); }
-    var url = "https://wa.me/8801940376805?text=" + encodeURIComponent(lines.join("\n"));
+    var url = "https://wa.me/" + whatsappIntl + "?text=" + encodeURIComponent(lines.join("\n"));
     window.open(url, "_blank", "noopener");
   });
 
   document.getElementById("year").textContent = new Date().getFullYear();
 })();
+
 </script>
 </body>
 </html>

@@ -1,0 +1,492 @@
+{
+ "content": {
+  "about": "One creator. One vision. Your story, from the first idea to the final frame — শুটিং, এডিটিং, মোশন আর ডিজাইন, সব এক জায়গায়।",
+  "contact": {
+   "email": "rahat.asia1996@gmail.com",
+   "facebook": "https://www.facebook.com/rahatworlds",
+   "location": "404/A Free School Street, Hatirpool, Dhaka-1205, Bangladesh",
+   "phoneAlt": "01518-422646",
+   "whatsapp": "01940376805"
+  },
+  "experience": [
+   {
+    "mark": "AS",
+    "org": "Asuna Skill Development Institute",
+    "period": "14 Sep – 20 Dec 2026 · 3 Months",
+    "points": [
+     "Professional training in cinematography, video editing, motion graphics, graphic design, script writing and content creation.",
+     "Practised camera work, lighting, editing workflow and motion design through hands-on projects.",
+     "Produced promotional and social-media video content, including Bengali voiceover videos with animated keyword captions."
+    ],
+    "position": "Student / Trainee — The Art of Creation (Residential)",
+    "tags": [
+     "Cinematography",
+     "Video Editing",
+     "Motion Graphics",
+     "Script Writing",
+     "Graphic Design",
+     "Content Creation"
+    ]
+   },
+   {
+    "mark": "DT",
+    "org": "Dhaka Times",
+    "period": "2016 – 2021 · 5 Years",
+    "points": [
+     "Managed SEO to improve website visibility and traffic.",
+     "Handled social media platforms for content sharing and audience engagement.",
+     "Edited photos and updated and published news articles regularly."
+    ],
+    "position": "IT Assistant",
+    "tags": [
+     "SEO",
+     "Social Media",
+     "Photo Editing",
+     "News Publishing"
+    ]
+   },
+   {
+    "mark": "EDGE",
+    "org": "EDGE Project — BCC, ICT Division",
+    "period": "Trainer",
+    "points": [
+     "Delivered hands-on training on essential digital productivity tools in classroom settings.",
+     "Supported learners with instruction, communication and guidance."
+    ],
+    "position": "Trainer (MS Office / Digital Skills)",
+    "tags": [
+     "MS Office",
+     "Digital Skills",
+     "Training",
+     "Communication"
+    ]
+   },
+   {
+    "mark": "TSA",
+    "org": "TSA Buying House",
+    "period": "Warehouse In-charge",
+    "points": [
+     "Worked as Warehouse In-charge at TSA, a buying house, with responsibility for warehouse operations.",
+     "Looked after inventory and day-to-day warehouse activities."
+    ],
+    "position": "Warehouse In-charge",
+    "tags": [
+     "Warehouse Operations",
+     "Inventory",
+     "Responsibility"
+    ]
+   },
+   {
+    "mark": "CM",
+    "org": "Care Me",
+    "period": "Customer Care",
+    "points": [
+     "Worked in Customer Care at Care Me, an online shopping e-commerce platform.",
+     "Provided customer support to online shoppers."
+    ],
+    "position": "Customer Care — Online Shopping E-commerce",
+    "tags": [
+     "Customer Care",
+     "E-commerce",
+     "Customer Support"
+    ]
+   }
+  ],
+  "hero": {
+   "badge": "Open for freelance projects & collaborations",
+   "lede": "Video editor and cinematographer who shoots, edits and animates. At **The Art of Creation**, I trained in cinematography, video editing, motion graphics and script writing, and made promotional videos and Bengali voiceover videos with animated captions. Before that, I spent five years at **Dhaka Times** handling news photos, social media and publishing.",
+   "name": "MD. RAHAT",
+   "role": "Video Editor | Cinematographer | Motion Designer",
+   "tagline": "Shoot. Edit. Animate."
+  },
+  "services": [
+   {
+    "description": "30-second product ads with Bengali voiceover and animated captions — made from your product photos or a full shoot.",
+    "title": "Product & Commercial Video"
+   },
+   {
+    "description": "Scroll-stopping reels for Facebook and YouTube — strong hook in the first seconds, captions, music and clean cuts.",
+    "title": "Social Media Reels"
+   },
+   {
+    "description": "Real people, real stories. Script, shoot and edit for documentary and human-story videos.",
+    "title": "Documentary & Storytelling"
+   },
+   {
+    "description": "Send your footage — get back a polished edit with color grading, sound design and subtitles.",
+    "title": "Video Editing & Color Grading"
+   },
+   {
+    "description": "Animated titles, keyword captions, logo animation and promo motion design in After Effects.",
+    "title": "Motion Graphics"
+   },
+   {
+    "description": "Camera and lighting for interviews, talking-head videos, events and commercial shoots.",
+    "title": "Cinematography"
+   }
+  ],
+  "skills": {
+   "ai": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "ElevenLabs",
+    "AI Filmmaking",
+    "Social Media & Facebook Marketing",
+    "Microsoft Office 365",
+    "Java · Spring Boot · Flutter"
+   ],
+   "core": [
+    "Video Editing & Color Grading",
+    "Cinematography & Lighting",
+    "Motion Graphics & Sound",
+    "Script Writing & Storytelling",
+    "Graphic Design",
+    "Content Creation",
+    "Concept Development & Visualisation",
+    "Creative Problem-Solving & Teamwork",
+    "Training & Clear Communication",
+    "Ability to Work Under Pressure"
+   ],
+   "software": [
+    {
+     "abbr": "Pr",
+     "name": "Premiere Pro",
+     "sub": "Video Editing"
+    },
+    {
+     "abbr": "Ae",
+     "name": "After Effects",
+     "sub": "Motion Graphics"
+    },
+    {
+     "abbr": "Ps",
+     "name": "Photoshop",
+     "sub": "Graphic Design"
+    }
+   ]
+  }
+ },
+ "items": [
+  {
+   "bn": "মেরাদিয়ায় সিনেমাটোগ্রাফি",
+   "category": "Cinematography",
+   "description": "Camera work shot in Meradia, Dhaka — framing, movement and natural light.",
+   "featured": true,
+   "id": "meradia-cinematography",
+   "link": "https://drive.google.com/file/d/1CNOiTcKagi1F-HuACkAKE7JQmScMGIdn/view?usp=drivesdk",
+   "role": "Cinematography",
+   "title": "Meradia — Cinematography"
+  },
+  {
+   "bn": "কম্পিউটার ল্যাবে স্ট্যাটিক শট",
+   "category": "Cinematography",
+   "description": "Static camera shot practice inside a computer lab.",
+   "featured": false,
+   "id": "static-shot-computer-lab",
+   "link": "https://drive.google.com/file/d/15C27vz_XCoydowB7ZRx4mSOKZq9i1f8i/view?usp=drivesdk",
+   "role": "Cinematography",
+   "title": "Static Shot — Computer Lab"
+  },
+  {
+   "bn": "নদীর পাড়ে পোর্ট্রেট শট",
+   "category": "Cinematography",
+   "description": "Cinematography practice — portrait framing by the river.",
+   "featured": false,
+   "id": "riverside-portrait",
+   "link": "https://drive.google.com/file/d/1egmHFkF_HaAr6dVc6ScXuBJVxLuMUX1V/view?usp=drivesdk",
+   "role": "Cinematography",
+   "title": "Riverside Portrait"
+  },
+  {
+   "bn": "সিনেমাটিক লো অ্যাঙ্গেল এডিট",
+   "category": "Video Editing",
+   "description": "Low-angle footage shaped into a cinematic edit.",
+   "featured": true,
+   "id": "cinematic-low-angle-edit",
+   "link": "https://drive.google.com/file/d/1HcQqkT2ah4K7tqqBVqEO5UOl7YEXgQvX/view?usp=drivesdk",
+   "role": "Editing · Color Grading",
+   "title": "Cinematic Low Angle — Video Edit"
+  },
+  {
+   "bn": "গ্রামের জীবনের গল্প",
+   "category": "Video Editing",
+   "description": "A story-driven edit of everyday rural life in Bangladesh.",
+   "featured": false,
+   "id": "rural-life-story",
+   "link": "https://drive.google.com/file/d/1h6pk3GmCzPJIIROvPdNJhkaTf6C1dks_/view?usp=drivesdk",
+   "role": "Editing · Color Grading",
+   "title": "Rural Life Story — Video Edit"
+  },
+  {
+   "bn": "ইসলামিক লেকচার — মাল্টিক্যাম",
+   "category": "Video Editing",
+   "description": "Multi-camera lecture edit with clean cuts and clear audio.",
+   "featured": false,
+   "id": "islamic-lecture-multicam",
+   "link": "https://drive.google.com/file/d/1Gah0if1o0mFuLtwToOrQWmVuWbqm9cih/view?usp=drivesdk",
+   "role": "Multicam Editing · Sound",
+   "title": "Islamic Lecture — Multicam Edit"
+  },
+  {
+   "bn": "মোবাইল ব্যাংকিং প্রোমো",
+   "category": "Motion Graphics",
+   "description": "Motion graphics promo concept for mobile banking.",
+   "featured": true,
+   "id": "bkash-promo",
+   "link": "https://drive.google.com/file/d/1wZan8bb_lssBwnkzyKmB2Pk9mwofKo6h/view?usp=drivesdk",
+   "role": "Motion Graphics · Editing",
+   "title": "bKash Promo"
+  },
+  {
+   "bn": "ফার্নিচার প্রোমো ভিডিও",
+   "category": "Motion Graphics",
+   "description": "Product promo animation for furniture e-commerce.",
+   "featured": false,
+   "id": "othoba-furniture-promo",
+   "link": "https://drive.google.com/file/d/13A9hFDNlv1z-XJvV8ao3Jerdl9tcoXd-/view?usp=drivesdk",
+   "role": "Motion Graphics · Editing",
+   "title": "Othoba Furniture Promo"
+  },
+  {
+   "bn": "স্কিনকেয়ার কমার্শিয়াল",
+   "category": "Motion Graphics",
+   "description": "Beauty product commercial with motion elements, made for Rahat World.",
+   "featured": false,
+   "id": "ponds-commercial",
+   "link": "https://drive.google.com/file/d/1Trfh5eQilK77mv2tY9tMu2nUFL0QEMwH/view?usp=drivesdk",
+   "role": "Editing · Motion Graphics",
+   "title": "Pond's Skincare Commercial"
+  },
+  {
+   "bn": "পার্সোনাল ব্র্যান্ড ইন্ট্রো",
+   "category": "Motion Graphics",
+   "description": "Animated intro for my own personal brand.",
+   "featured": false,
+   "id": "personal-brand-intro",
+   "link": "https://drive.google.com/file/d/1SwKbg5t3bqod-yrBV8efnGoYXQvMU9XL/view?usp=drivesdk",
+   "role": "Motion Design · Sound",
+   "title": "Personal Brand Intro"
+  },
+  {
+   "bn": "শীতের পোশাকের প্যাকেজ প্রোমো",
+   "category": "Motion Graphics",
+   "description": "Promo animation for a winter clothing package.",
+   "featured": false,
+   "id": "winter-clothing-promo",
+   "link": "https://drive.google.com/file/d/1NexyvEnCPuSvgtkHkUFk6Wv-AvQUy5Fl/view?usp=drivesdk",
+   "role": "Motion Graphics · Editing",
+   "title": "Winter Clothing Package Promo"
+  },
+  {
+   "bn": "গ্রিন ওয়েভ ব্যাকগ্রাউন্ড অ্যানিমেশন",
+   "category": "Motion Graphics",
+   "description": "Animated wave background loop.",
+   "featured": false,
+   "id": "green-wave-animation",
+   "link": "https://drive.google.com/file/d/1yEE6Qs4p1oXgjkgRWPEQBH31J4oiSAIa/view?usp=drivesdk",
+   "role": "Motion Graphics",
+   "title": "Green Wave Background Animation"
+  },
+  {
+   "bn": "মোশন গ্রাফিক্স স্যাম্পল ১",
+   "category": "Motion Graphics",
+   "description": "Vertical motion graphics sample.",
+   "featured": false,
+   "id": "motion-sample-1",
+   "link": "https://drive.google.com/file/d/1dO2MylRonAcK-yr1lxgoqggwmt-swjop/view?usp=drivesdk",
+   "role": "Motion Graphics",
+   "title": "Motion Graphics Sample 1 — Vertical"
+  },
+  {
+   "bn": "মোশন গ্রাফিক্স স্যাম্পল ২",
+   "category": "Motion Graphics",
+   "description": "Motion graphics sample work.",
+   "featured": false,
+   "id": "motion-sample-2",
+   "link": "https://drive.google.com/file/d/1jqFu8902BWchqCPekqZMDctWhjPLK2PI/view?usp=drivesdk",
+   "role": "Motion Graphics",
+   "title": "Motion Graphics Sample 2"
+  },
+  {
+   "bn": "মোশন গ্রাফিক্স স্যাম্পল ৩",
+   "category": "Motion Graphics",
+   "description": "Motion graphics sample work.",
+   "featured": false,
+   "id": "motion-sample-3",
+   "link": "https://drive.google.com/file/d/1huqPgiDDZu_QB48FJ3ZF825gleIo-ll5/view?usp=drivesdk",
+   "role": "Motion Graphics",
+   "title": "Motion Graphics Sample 3"
+  },
+  {
+   "bn": "বিজনেস কার্ড ডিজাইন",
+   "category": "Graphic Design",
+   "description": "Print-ready business card design with logo.",
+   "featured": true,
+   "id": "business-card-logo",
+   "link": "https://drive.google.com/file/d/1Ixv2sg7eLm67LVifLeHioXMMZKAbr3Lu/view?usp=drivesdk",
+   "role": "Graphic Design",
+   "title": "Business Card — Rahat World (Logo)"
+  },
+  {
+   "bn": "বিজনেস কার্ড — বেগুনি",
+   "category": "Graphic Design",
+   "description": "Business card design, purple version.",
+   "featured": false,
+   "id": "business-card-purple",
+   "link": "https://drive.google.com/file/d/1HsSw2mjIc3bWKU-aL5OD3ErQR1PUSBjz/view?usp=drivesdk",
+   "role": "Graphic Design",
+   "title": "Business Card — Rahat World (Purple)"
+  },
+  {
+   "bn": "বিজনেস কার্ড — সবুজ",
+   "category": "Graphic Design",
+   "description": "Business card design, green version.",
+   "featured": false,
+   "id": "business-card-green",
+   "link": "https://drive.google.com/file/d/1Fx2BEWuTaaIVIC87wovZzHnDrYoDLdXb/view?usp=drivesdk",
+   "role": "Graphic Design",
+   "title": "Business Card — Rahat World (Green)"
+  },
+  {
+   "bn": "“সেভ দ্য ওয়ার্ল্ড” পোস্টার",
+   "category": "Graphic Design",
+   "description": "Awareness poster with bold typography.",
+   "featured": false,
+   "id": "save-the-world-poster",
+   "link": "https://drive.google.com/file/d/1KhW64mGDXisJcmCgvWeo7IxbdidjssEC/view?usp=drivesdk",
+   "role": "Poster Design",
+   "title": "“Save The World” Poster"
+  },
+  {
+   "bn": "“সেপারেশন” ফিল্ম পোস্টার",
+   "category": "Graphic Design",
+   "description": "Poster design for a short film.",
+   "featured": false,
+   "id": "separation-poster",
+   "link": "https://drive.google.com/file/d/10eZmM6ihOkTUm2cSpCpLQt2wTHz9lEW_/view?usp=drivesdk",
+   "role": "Poster Design",
+   "title": "“Separation” Film Poster"
+  },
+  {
+   "bn": "“সেপারেশন” পোস্টার — ভার্টিক্যাল",
+   "category": "Graphic Design",
+   "description": "Vertical version of the Separation film poster.",
+   "featured": false,
+   "id": "separation-poster-vertical",
+   "link": "https://drive.google.com/file/d/19ZQ9yBQJLxnOPmkUZbV5Xz0D5z14fzbj/view?usp=drivesdk",
+   "role": "Poster Design",
+   "title": "“Separation” Poster — Vertical"
+  },
+  {
+   "bn": "ফটো রিটাচিং",
+   "category": "Graphic Design",
+   "description": "Color correction and clean, natural retouch.",
+   "featured": false,
+   "id": "photo-retouching",
+   "link": "https://drive.google.com/file/d/1XoeG1uCWIJXv2aB2A2Xhc1WnwMC1kTsd/view?usp=drivesdk",
+   "role": "Photo Retouching",
+   "title": "Photo Retouching — Before / After"
+  },
+  {
+   "bn": "পার্সোনাল প্রোফাইল পোস্টার",
+   "category": "Graphic Design",
+   "description": "Personal profile poster design.",
+   "featured": false,
+   "id": "profile-poster",
+   "link": "https://drive.google.com/file/d/1p6gQVetxWk16p-nTB_roBTG9nUW16tZV/view?usp=drivesdk",
+   "role": "Graphic Design",
+   "title": "Personal Profile Poster — Md Rahat"
+  },
+  {
+   "bn": "সাব্বির ডকুমেন্টারি",
+   "category": "Documentary",
+   "description": "Documentary story of Sabbir.",
+   "featured": true,
+   "id": "sabbir-documentary",
+   "link": "https://drive.google.com/file/d/1ghYmShdyITRim9ZGgCElXL9VYWopkqVM/view?usp=drivesdk",
+   "role": "Cinematography · Editing",
+   "title": "Sabbir — Documentary"
+  },
+  {
+   "bn": "মেরাদিয়া ডকুমেন্টারি",
+   "category": "Documentary",
+   "description": "Place-based documentary film from Meradia, Dhaka.",
+   "featured": false,
+   "id": "meradia-documentary",
+   "link": "https://drive.google.com/file/d/1DALMUnsISJOo-OWKQ8H4gybf-IzWzYjX/view?usp=drivesdk",
+   "role": "Cinematography · Editing",
+   "title": "Meradia — Documentary"
+  },
+  {
+   "bn": "শিমুল ডকুমেন্টারি",
+   "category": "Documentary",
+   "description": "Documentary story of Shimul Hasan.",
+   "featured": false,
+   "id": "shimul-documentary",
+   "link": "https://drive.google.com/file/d/1hC1lGkpycTOZrXzxCJStPcQU9_DHONhM/view?usp=drivesdk",
+   "role": "Cinematography · Editing",
+   "title": "Shimul — Documentary"
+  },
+  {
+   "bn": "“সঙ্গ” — শর্ট ফিল্ম",
+   "category": "Short Film",
+   "description": "Short film project — story, shoot and edit.",
+   "featured": true,
+   "id": "shongo-short-film",
+   "link": "https://drive.google.com/file/d/1W7Jdoj1wCXX1VHVbbxJqzWA8gL3nry0a/view?usp=drivesdk",
+   "role": "Script · Cinematography · Editing",
+   "title": "Shongo — Short Film"
+  },
+  {
+   "bn": "টকিং হেড ভিডিও",
+   "category": "Talking Head",
+   "description": "On-camera presentation with Bengali captions.",
+   "featured": true,
+   "id": "talking-head-rahat",
+   "link": "https://drive.google.com/file/d/1ksa8jybe3nIs5x_5reRJWEqtHVccAcZD/view?usp=drivesdk",
+   "role": "Presenter · Editing · Captions",
+   "title": "Talking Head — Md. Rahat"
+  },
+  {
+   "bn": "টকিং হেড — ইসলামিক বক্তা",
+   "category": "Talking Head",
+   "description": "Talking-head video of an Islamic speaker.",
+   "featured": false,
+   "id": "talking-head-islamic-speaker",
+   "link": "https://drive.google.com/file/d/1aKf8p-EAmOM81DydOs5R7FNL5_z9j5vd/view?usp=drivesdk",
+   "role": "Cinematography · Editing",
+   "title": "Talking Head — Islamic Speaker"
+  },
+  {
+   "bn": "মেরাদিয়া — সাউন্ড ডিজাইন সিন",
+   "category": "Sound Design",
+   "description": "Sound design for a scene shot in Meradia.",
+   "featured": true,
+   "id": "meradia-sound-design",
+   "link": "https://drive.google.com/file/d/1UeTlvBkg6k4yNkkgo103WfenCjIxEsVl/view?usp=drivesdk",
+   "role": "Sound Design",
+   "title": "Meradia — Sound Design Scene"
+  },
+  {
+   "bn": "গ্রুপ ওয়ার্ক — অপচয়",
+   "category": "Group Work",
+   "description": "Group project video made with the team.",
+   "featured": false,
+   "id": "group-work-opochoi",
+   "link": "https://drive.google.com/file/d/1T_2psMKjG1oCvOp-FXf3YkwUc4ygBXX_/view?usp=drivesdk",
+   "role": "Group Work",
+   "title": "Group Work — Opochoi"
+  },
+  {
+   "bn": "গ্রুপ ওয়ার্ক — বিজ্ঞাপন",
+   "category": "Group Work",
+   "description": "Group project ad video made with the team.",
+   "featured": false,
+   "id": "group-work-add",
+   "link": "https://drive.google.com/file/d/14qv9c0Jrc89fAjRQ8kiv6hIq_kfkubVw/view?usp=drivesdk",
+   "role": "Group Work",
+   "title": "Group Work — Ad"
+  }
+ ]
+}
